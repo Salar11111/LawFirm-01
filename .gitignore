@@ -52,7 +52,8 @@ prompt
 
 server.log
 
-# sqlite sidecars; the real database db/custom.db stays tracked
+# sqlite databases - never commit database binaries
+*.db
 *.db-journal
 *.db-wal
 *.db-shm
